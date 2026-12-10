@@ -15,6 +15,12 @@ I work on **trustworthy machine learning for medical imaging and clinical screen
 - **Label-free reliability signals in mammography classification under composite domain-and-task shift.** S. Singh. Tests whether softmax confidence and other label-free signals stay useful when site, scanner and task change together.
 - **Auditing acquisition confounding in explainable ASD screening.** A staged protocol for catching features that track how data was acquired rather than the condition studied.
 
+#### Current work
+
+**Tunnel BIM generator** · Intern at Altinok and GeomatikAI (ongoing, code private)
+Turns a CAD section drawing and a tunnel alignment into a 3D BIM model. It reads DXF sections, places lining, shotcrete, steel ribs, rock bolts and fittings ring by ring along curves and grades, switches support class by chainage zone, and then proves the model matches the drawing by measurement (section conformance, joint gaps, end coverage, clearance). Outputs are glTF, a per-element trace and a browser viewer. It is being applied to an escape tunnel and an access adit on a live rail project.
+Stack: Python, ezdxf, trimesh, Shapely, three.js.
+
 #### Selected projects
 
 | Project | What it is | Stack |
