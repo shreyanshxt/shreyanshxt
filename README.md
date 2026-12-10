@@ -6,7 +6,7 @@ I build machine learning systems in two areas: **medical imaging** (brain MRI se
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [Mlunet-Brain-Tumor-Segmentation](https://github.com/shreyanshxt/Mlunet-Brain-Tumor-Segmentation) | Attention-enhanced ML-UNet for brain tumor segmentation on MRI, with explainability (XAI) | PyTorch |
+| Mlunet-Brain-Tumor-Segmentation (repo private for now) | Attention-enhanced ML-UNet for brain tumor segmentation on MRI, with explainability (XAI) | PyTorch |
 | [synthetic-brain-tumor](https://github.com/shreyanshxt/synthetic-brain-tumor) | Pipeline that generates synthetic tumors in 3D MRI volumes | Python, NumPy |
 | [Backtesting_engine](https://github.com/shreyanshxt/Backtesting_engine) | Event-driven backtester with slippage, commissions and risk metrics | Python |
 | [FinSight](https://github.com/shreyanshxt/FinSight) | AI trading agent that turns market data into trade decisions using local LLMs | Python, Ollama |
